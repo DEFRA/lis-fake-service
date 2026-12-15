@@ -1,0 +1,46 @@
+{
+  "status": "cancelled",
+  "identifier": "22/055/0055",
+  "holdingType": "AH",
+  "name": "Closed Farm",
+  "startDate": "2005-01-01T00:00:00Z",
+  "endDate": "2020-06-30T00:00:00Z",
+  "location": {
+    "osMapReference": "SP8851",
+    "easting": 488555,
+    "northing": 251555,
+    "address": {
+      "udprn": 23456855,
+      "addressLine1": "Closed Farm",
+      "addressLine2": "Warrington Road",
+      "postTown": "Olney",
+      "locality": "Buckinghamshire",
+      "postcode": "MK1 2AF",
+      "country": "England"
+    }
+  },
+  "associations": [
+    {
+      "customerNumber": "CUST0002",
+      "roles": [
+        {
+          "code": "owner",
+          "species": ["Cattle"]
+        },
+        {
+          "code": "keeper",
+          "species": ["Cattle"]
+        }
+      ]
+    }
+  ],
+  "allowedSpecies": ["Cattle"],
+  "marks": [
+    {
+      "mark": "UK 600055",
+      "startDate": "2005-01-01T00:00:00Z",
+      "endDate": "2020-06-30T00:00:00Z",
+      "species": ["Cattle"]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "status": "active",
+  "identifier": "22/050/0050",
+  "holdingType": "AH",
+  "name": "Edgecase Farm",
+  "startDate": "1990-01-01T00:00:00Z",
+  "endDate": null,
+  "location": {
+    "osMapReference": "SP8851",
+    "easting": 488550,
+    "northing": 251550,
+    "address": {
+      "udprn": 23456850,
+      "addressLine1": "Edgecase Farm",
+      "addressLine2": "Boundary Lane",
+      "postTown": "Olney",
+      "locality": "Buckinghamshire",
+      "postcode": "MK1 2AA",
+      "country": "England"
+    },
+    "correspondenceAddress": {
+      "udprn": 23456851,
+      "addressLine1": "Edgecase Farm Office",
+      "addressLine2": "5 Market Place",
+      "postTown": "Olney",
+      "locality": "Buckinghamshire",
+      "postcode": "MK1 2AB",
+      "country": "England"
+    }
+  },
+  "associations": [
+    {
+      "customerNumber": "CUST0002",
+      "roles": [
+        {
+          "code": "owner",
+          "species": ["Cattle"]
+        },
+        {
+          "code": "keeper",
+          "species": ["Cattle"]
+        }
+      ]
+    }
+  ],
+  "allowedSpecies": ["Cattle"],
+  "marks": [
+    {
+      "mark": "UK 600000",
+      "startDate": "1990-01-01T00:00:00Z",
+      "endDate": null,
+      "species": ["Cattle"]
+    }
+  ]
+}

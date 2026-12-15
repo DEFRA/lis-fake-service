@@ -1,0 +1,19 @@
+{
+  "earTag": "UK600000000001",
+  "sex": "Female",
+  "breedCode": null,
+  "birthDate": "2023-03-01",
+  "currentCph": "22/050/0050",
+  "registrationDate": "2023-03-04",
+  "dateOnCph": "2023-03-01",
+  "dateOffCph": null,
+  "dateOfDeath": null,
+  "calvingDates": [],
+  "parentage": [
+    {
+      "relationship": "GeneticDam",
+      "earTag": "UK600000000101"
+    }
+  ],
+  "restrictionStatus": "Unrestricted"
+}

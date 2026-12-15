@@ -118,8 +118,8 @@ describe('GET /luis/Hsa/{v}/Export', () => {
 
     // Assert
     expect(response.statusCode).toBe(200)
-    expect(response.result.Records).toBe(600)
-    expect(response.result.Tags).toHaveLength(600)
+    expect(response.result.Records).toBe(840)
+    expect(response.result.Tags).toHaveLength(840)
     expect(response.result.Further).toBe(false)
     expect(Object.keys(response.result.Tags[0])).toEqual([
       'Entity_Type',

@@ -57,7 +57,7 @@ describe('luis tags', () => {
     const todays = dayRecords(exportTags(), 323)
 
     // Assert
-    expect(todays).toHaveLength(20)
+    expect(todays).toHaveLength(28)
     expect(todays.slice(0, 2).map((record) => record.For_Tag)).toEqual([1, 2])
     expect(todays[0]).toMatchObject({
       Entity_Id: 5323000,
@@ -79,7 +79,7 @@ describe('luis tags', () => {
     const records = exportTags()
 
     // Assert
-    expect(records).toHaveLength(600)
+    expect(records).toHaveLength(840)
     expect(records[0].Export_Id).toBe(294)
     expect(records.at(-1).Export_Id).toBe(323)
   })
@@ -123,9 +123,9 @@ describe('luis tags', () => {
     const records = exportTags()
 
     // Assert
-    expect(records).toHaveLength(1980)
+    expect(records).toHaveLength(2772)
     expect(new Set(records.map((record) => record.Tag.Printed_Tag)).size).toBe(
-      990
+      1386
     )
   })
 
@@ -181,7 +181,7 @@ describe('luis tags', () => {
     const records = exportTags()
 
     // Assert
-    expect(records).toHaveLength(40)
+    expect(records).toHaveLength(56)
     expect(records[0].Export_Id).toBe(0)
   })
 
