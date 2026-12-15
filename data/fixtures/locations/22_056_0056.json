@@ -1,0 +1,48 @@
+{
+  "status": "inactive",
+  "inactiveFrom": "2000-01-01",
+  "inactiveTo": "2099-12-31",
+  "identifier": "22/056/0056",
+  "holdingType": "AH",
+  "name": "Dormant Farm",
+  "startDate": "2000-01-01T00:00:00Z",
+  "endDate": null,
+  "location": {
+    "osMapReference": "SP8851",
+    "easting": 488556,
+    "northing": 251556,
+    "address": {
+      "udprn": 23456856,
+      "addressLine1": "Dormant Farm",
+      "addressLine2": "Yardley Road",
+      "postTown": "Olney",
+      "locality": "Buckinghamshire",
+      "postcode": "MK1 2AG",
+      "country": "England"
+    }
+  },
+  "associations": [
+    {
+      "customerNumber": "CUST0002",
+      "roles": [
+        {
+          "code": "owner",
+          "species": ["Cattle"]
+        },
+        {
+          "code": "keeper",
+          "species": ["Cattle"]
+        }
+      ]
+    }
+  ],
+  "allowedSpecies": ["Cattle"],
+  "marks": [
+    {
+      "mark": "UK 600056",
+      "startDate": "2000-01-01T00:00:00Z",
+      "endDate": null,
+      "species": ["Cattle"]
+    }
+  ]
+}

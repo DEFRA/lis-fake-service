@@ -100,7 +100,19 @@ describe('cphsForEmail()', () => {
       { cph: '22/006/0006', role: 'owner' },
       { cph: '22/006/0006', role: 'keeper' },
       { cph: '22/007/0007', role: 'owner' },
-      { cph: '22/007/0007', role: 'keeper' }
+      { cph: '22/007/0007', role: 'keeper' },
+      { cph: '22/050/0050', role: 'owner' },
+      { cph: '22/050/0050', role: 'keeper' },
+      { cph: '22/051/0051', role: 'keeper' },
+      { cph: '22/052/0052', role: 'owner' },
+      { cph: '22/052/0052', role: 'keeper' },
+      { cph: '22/053/0053', role: 'owner' },
+      { cph: '22/053/0053', role: 'keeper' },
+      { cph: '22/054/0054', role: 'owner' },
+      { cph: '22/055/0055', role: 'owner' },
+      { cph: '22/055/0055', role: 'keeper' },
+      { cph: '22/056/0056', role: 'owner' },
+      { cph: '22/056/0056', role: 'keeper' }
     ])
   })
 

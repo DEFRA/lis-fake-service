@@ -51,7 +51,7 @@ describe('GET /krds/api/v2/holdings', () => {
     expect(response.result).toEqual(
       expect.objectContaining({
         count: 10,
-        totalCount: 13,
+        totalCount: 20,
         page: 1,
         pageSize: 10,
         totalPages: 2,
@@ -70,7 +70,7 @@ describe('GET /krds/api/v2/holdings', () => {
     // Act
     const response = await server.inject({
       method: 'GET',
-      url: '/krds/api/v2/holdings?page=3&pageSize=5',
+      url: '/krds/api/v2/holdings?page=3&pageSize=7',
       headers: { authorization: VALID_AUTH_HEADER }
     })
 
@@ -78,10 +78,10 @@ describe('GET /krds/api/v2/holdings', () => {
     expect(response.statusCode).toBe(200)
     expect(response.result).toEqual(
       expect.objectContaining({
-        count: 3,
-        totalCount: 13,
+        count: 6,
+        totalCount: 20,
         page: 3,
-        pageSize: 5,
+        pageSize: 7,
         totalPages: 3,
         hasNextPage: false,
         hasPreviousPage: true
@@ -120,7 +120,8 @@ describe('GET /krds/api/v2/holdings', () => {
     // Assert
     expect(response.statusCode).toBe(200)
     expect(response.result.values[0].identifier).toBe('22/003/0003')
-    expect(response.result.values[1].name).toBe('Cancelled Holding')
+    expect(response.result.values[1].identifier).toBe('22/051/0051')
+    expect(response.result.values[2].name).toBe('Cancelled Holding')
   })
 
   test('it returns association addresses and an integer udprn', async () => {

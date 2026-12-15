@@ -1,0 +1,46 @@
+{
+  "status": "active",
+  "identifier": "22/053/0053",
+  "holdingType": "AH",
+  "name": "The Old Rectory Farm incorporating Lower Brookfield, Willow Bank, Mill End and Great Ashby Meadows",
+  "startDate": "2008-09-15T00:00:00Z",
+  "endDate": null,
+  "location": {
+    "osMapReference": "SP8851",
+    "easting": 488553,
+    "northing": 251553,
+    "address": {
+      "udprn": 23456853,
+      "addressLine1": "Brookfield House",
+      "addressLine2": "Brook Lane",
+      "postTown": "Olney",
+      "locality": "Buckinghamshire",
+      "postcode": "MK1 2AD",
+      "country": "England"
+    }
+  },
+  "associations": [
+    {
+      "customerNumber": "CUST0002",
+      "roles": [
+        {
+          "code": "owner",
+          "species": ["Cattle"]
+        },
+        {
+          "code": "keeper",
+          "species": ["Cattle"]
+        }
+      ]
+    }
+  ],
+  "allowedSpecies": ["Cattle"],
+  "marks": [
+    {
+      "mark": "UK 600053",
+      "startDate": "2008-09-15T00:00:00Z",
+      "endDate": null,
+      "species": ["Cattle"]
+    }
+  ]
+}

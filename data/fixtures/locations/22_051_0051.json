@@ -1,0 +1,35 @@
+{
+  "status": "active",
+  "identifier": "22/051/0051",
+  "holdingType": null,
+  "name": null,
+  "startDate": null,
+  "endDate": null,
+  "location": {
+    "osMapReference": null,
+    "easting": null,
+    "northing": null,
+    "address": {
+      "udprn": null,
+      "addressLine1": null,
+      "addressLine2": null,
+      "postTown": null,
+      "locality": null,
+      "postcode": null,
+      "country": null
+    }
+  },
+  "associations": [
+    {
+      "customerNumber": "CUST0002",
+      "roles": [
+        {
+          "code": "keeper",
+          "species": []
+        }
+      ]
+    }
+  ],
+  "allowedSpecies": [],
+  "marks": []
+}
